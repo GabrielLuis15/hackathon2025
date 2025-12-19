@@ -1,0 +1,363 @@
+/* Footer */
+@import url('https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css');
+
+@font-face {
+  font-family: Agrandir;
+  src: url(../fontes/Agrandir/Agrandir-Regular.otf) format(opentype);
+   font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Agrandir Bold;
+  src: url(../fontes/Agrandir/Agrandir-TextBold.otf) format(opentype);
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1{
+  font-family: Agrandir Bold;
+}
+
+h3{
+  font-family: Agrandir;
+}
+
+h5, p{
+  font-family: Agrandir;
+}
+
+#texto{
+  font-family: Agrandir;
+}
+
+section {
+  padding: 60px 0;
+}
+
+
+.checkin-container {
+  background: white;
+  padding: 30px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  width: 90%;
+  margin-left: 5%;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+}
+
+.emoji-options {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.emoji-options label {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 20px;
+  width: 20%;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+#resultado {
+  margin-top: 25px;
+  padding: 15px;
+  border-left: 4px solid #4caf50;
+  background-color: #e8f5e9;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.hidden {
+  display: none;
+}
+
+
+section .section-title {
+  text-align: center;
+  color: #007b5e;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+}
+
+#footer {
+  background: #2f4f75 !important;
+}
+
+#footer h5 {
+  padding-left: 10px;
+  border-left: 3px solid #eeeeee;
+  padding-bottom: 6px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+#footer a {
+  color: #ffffff;
+  text-decoration: none !important;
+  background-color: transparent;
+  -webkit-text-decoration-skip: objects;
+}
+
+#footer ol.social li {
+  padding: 3px 0;
+}
+
+#footer ol.social li a i {
+  margin-right: 5px;
+  font-size: 25px;
+  -webkit-transition: .5s all ease;
+  -moz-transition: .5s all ease;
+  transition: .5s all ease;
+}
+
+#footer ol.social li:hover a i {
+  font-size: 30px;
+  margin-top: -10px;
+}
+
+#footer ol.social li a,
+#footer ol.quick-links li a {
+  color: #ffffff;
+}
+
+#footer ol.social li a:hover {
+  color: #eeeeee;
+}
+
+#footer ol.quick-links li {
+  padding: 3px 0;
+  -webkit-transition: .5s all ease;
+  -moz-transition: .5s all ease;
+  transition: .5s all ease;
+}
+
+#footer ol.quick-links li:hover {
+  padding: 3px 0;
+  margin-left: 5px;
+  font-weight: 700;
+}
+
+#footer ol.quick-links li a i {
+  margin-right: 5px;
+}
+
+#footer ol.quick-links li:hover a i {
+  font-weight: 700;
+}
+
+@media (max-width:767px) {
+  #footer h5 {
+    padding-left: 0;
+    border-left: transparent;
+    padding-bottom: 0px;
+    margin-bottom: 10px;
+  }
+}
+
+.balão {
+  position: relative;
+  background: #4A90E2;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  width: max-content;
+  font-family: sans-serif;
+  font-size: 14px;
+  margin: 50px;
+  margin-left: 40%;
+  margin-top: 20%;
+}
+
+/* Criando a setinha com ::after */
+.balão::after {
+  content: '';
+  position: absolute;
+  top: 100%; /* abaixo do balão */
+  left: 40px; /* onde a seta será alinhada */
+  width: 0;
+  height: 0;
+  border-width: 20px;
+  border-style: solid;
+  border-color: #4A90E2 transparent transparent transparent;
+}
+
+/*teste*/
+.container#gato {
+      position: relative;
+      display: inline-block;
+    }
+
+    .speech-bubble {
+      position: absolute;
+      top: -80px;
+      left: 80px;
+      width: 500px;
+      background: white;
+      border: 2px solid black;
+      border-radius: 30px;
+      padding: 30px 40px;
+      font-size: 25px;
+      line-height: 1.4;
+    }
+
+    .speech-bubble::after {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 30px;
+      width: 0;
+      height: 0;
+      border: 10px solid transparent;
+      border-top-color: black;
+    }
+
+    .speech-bubble::before {
+      content: '';
+      position: absolute;
+      bottom: -18px;
+      left: 30px;
+      width: 0;
+      height: 0;
+      border: 10px solid transparent;
+      border-top-color: white;
+    }
+
+    .cat {
+      width: 400px;
+    }
+
+/*final do teste*/
+
+/*diario - início*/
+h1 {
+  text-align: center;
+}
+
+.botoes-gerais {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+#exportar-btn,
+#limpar-btn {
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#exportar-btn {
+  background-color: #28a745;
+}
+#exportar-btn:hover {
+  background-color: #218838;
+}
+
+#limpar-btn {
+  background-color: #dc3545;
+}
+#limpar-btn:hover {
+  background-color: #c82333;
+}
+
+.dia {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.dia h2 {
+  margin-top: 0;
+}
+
+.entrada-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.entrada-form textarea {
+  width: 100%;
+  height: 80px;
+  padding: 10px;
+  resize: vertical;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.entrada-form button {
+  align-self: flex-end;
+  background-color: #007bff;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.entrada-form button:hover {
+  background-color: #0056b3;
+}
+
+.entradas {
+  margin-top: 15px;
+}
+
+.entrada {
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+  white-space: pre-wrap;
+  border-left: 4px solid #007bff;
+}
+
+.entrada small {
+  display: block;
+  color: #666;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+/*diário - fim*/

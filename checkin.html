@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackathon</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body id="check-in">
+    <div><img src="img/logoquadrada.png" alt="Logo" style="width: 15%; height: auto; margin-left: 42%;"></div>
+
+  <div class="checkin-container" style="background-color: #d5e9f4; margin-bottom: 5%; box-shadow: 5px 5px #b4b4b4;">
+    <div class="row">
+        <div class="col-md-12">
+            
+    <h1 id="check-in">Check-in emocional</h1>
+
+    <form id="checkinForm">
+      <!-- Etapa 1: Sentimento -->
+      <label for="humor" id="label">Como você está se sentindo hoje?</label>
+      <div class="emoji-options">
+        <label id="check-in"><input type="radio" name="humor" value="😢 Triste"> 😢</label>
+        <label id="check-in"><input type="radio" name="humor" value="😐 Neutro"> 😐</label>
+        <label id="ckeck-in"><input type="radio" name="humor" value="🙂 Ok"> 🙂</label>
+        <label id="ckeck-in"><input type="radio" name="humor" value="😄 Bem"> 😄</label>
+      </div>
+
+      <!-- Etapa 2: O que está presente -->
+      <label for="pensamento" id="check-in">O que está mais presente na sua mente agora?</label>
+      <textarea id="pensamento" rows="3" placeholder="Digite aqui..." id="ckeck-in"></textarea>
+
+      <!-- Etapa 3: O que você precisa -->
+      <label for="precisa" id="check-in">O que você precisa agora?</label>
+      <textarea id="precisa" rows="2" placeholder="Escreva algo como 'descansar', 'respirar', 'conversar'..." id="check-in"></textarea>
+
+      <!-- Botão -->
+      <button type="submit" id="check-in">Finalizar check-in</button>
+
+       <div class="row">
+        <div class="col-md-12 mt-3">
+            <a href="autoconhecimento.html" class="btn btn-primary">Voltar</a>
+       </div>
+       </div>
+    </form>
+
+    <!-- Resultado -->
+    <div id="resultado" class="hidden"></div>
+  </div>
+        </div>
+    </div>
+
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+  <script src="js/jquery-3.3.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/check.js"></script>
+</body>
+
+</html>

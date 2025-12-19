@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Roboto:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Roboto:ital@0;1&display=swap');
+
+body{
+    font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.balão {
+  position: relative;
+  background: #4A90E2;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  width: max-content;
+  font-family: sans-serif;
+  font-size: 14px;
+  margin: 50px;
+}
+
+/* Criando a setinha com ::after */
+.balão::after {
+  content: '';
+  position: absolute;
+  top: 100%; /* abaixo do balão */
+  left: 20px; /* onde a seta será alinhada */
+  width: 0;
+  height: 0;
+  border-width: 8px;
+  border-style: solid;
+  border-color: #4A90E2 transparent transparent transparent;
+}
+
+
